@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Décor Collection - Joy in A Box</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+<header>
+  <div class="top-bar">
+    <div class="logo"><a href="index.html">🎁 Joy in A Box</a></div>
+    <div class="top-icons">
+      <a href="#"><i class="fas fa-user-circle"></i></a>
+      <a href="#"><i class="fas fa-heart"></i></a>
+      <a href="#"><i class="fas fa-shopping-cart"></i></a>
+    </div>
+  </div>
+  <nav class="main-nav">
+    <ul class="nav-menu">
+      <li><a href="index.html">Home</a></li>
+      <li class="dropdown">
+        <a href="decor.html">Décor <i class="fas fa-chevron-down"></i></a>
+        <ul class="dropdown-content">
+          <li><a href="#wall-art">Wall Art</a></li>
+          <li><a href="#candles">Candles & Scents</a></li>
+          <li><a href="#vases">Vases & Planters</a></li>
+        </ul>
+      </li>
+      <li><a href="made-to-order.html">Made‑To‑Order</a></li>
+      <li><a href="fluff-snuggles.html">Fluff & Snuggles</a></li>
+      <li><a href="contact-about.html">Contact / About</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="page-header">
+    <h1>Décor Collection</h1>
+    <p>Artful accents that transform any space</p>
+  </section>
+
+  <section id="wall-art" class="product-section">
+    <h2>Wall Art</h2>
+    <div class="product-grid">
+      <div class="product-card"><img src="https://images.unsplash.com/photo-1513519245088-0e12902e35a6?w=300&h=300&fit=crop" alt="Abstract canvas"><h3>Abstract Harmony</h3><p>$189</p></div>
+      <div class="product-card"><img src="https://images.unsplash.com/photo-1549887534-1541e9326647?w=300&h=300&fit=crop" alt="Botanical print"><h3>Botanical Dreams</h3><p>$129</p></div>
+      <div class="product-card"><img src="https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?w=300&h=300&fit=crop" alt="Minimalist set"><h3>Minimalist Triptych</h3><p>$249</p></div>
+    </div>
+  </section>
+
+  <section id="candles" class="product-section">
+    <h2>Candles & Scents</h2>
+    <div class="product-grid">
+      <div class="product-card"><img src="https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?w=300&h=300&fit=crop" alt="Soy candle"><h3>Lavender & Cedar</h3><p>$42</p></div>
+      <div class="product-card"><img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=300&h=300&fit=crop" alt="Reed diffuser"><h3>Woodland Diffuser</h3><p>$58</p></div>
+    </div>
+  </section>
+
+  <section id="vases" class="product-section">
+    <h2>Vases & Planters</h2>
+    <div class="product-grid">
+      <div class="product-card"><img src="https://images.unsplash.com/photo-1616046229478-9901c5536a45?w=300&h=300&fit=crop" alt="Ceramic vase"><h3>Ribbed Ceramic</h3><p>$79</p></div>
+      <div class="product-card"><img src="https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=300&h=300&fit=crop" alt="Hanging planter"><h3>Macramé Hanger</h3><p>$45</p></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-col"><h4>Join the Joyletter</h4><form class="newsletter-form"><input type="email" placeholder="Your email address"><button type="submit">Subscribe</button></form></div>
+    <div class="footer-col"><h4>Contact</h4><ul><li><i class="fas fa-phone-alt"></i> +1 (555) 789-0123</li><li><i class="fas fa-envelope"></i> hello@joyinabox.com</li></ul></div>
+    <div class="footer-col"><h4>Follow Us</h4><div class="social-icons"><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-pinterest-p"></i></a></div></div>
+    <div class="footer-col"><h4>Joy in A Box</h4><ul><li><a href="#">Sustainability</a></li><li><a href="contact-about.html">About Us</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><p>&copy; 2025 Joy in A Box</p></div>
+</footer>
+
+<div class="floating-buttons">
+  <button id="scrollTopBtn" class="float-btn"><i class="fas fa-arrow-up"></i></button>
+  <a href="https://wa.me/15557890123" class="float-btn whatsapp-btn" target="_blank"><i class="fab fa-whatsapp"></i></a>
+</div>
+<script>
+  const btn = document.getElementById('scrollTopBtn');
+  window.addEventListener('scroll', () => btn.style.display = window.scrollY > 300 ? 'flex' : 'none');
+  btn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+  btn.style.display = 'none';
+</script>
+</body>
+</html>
